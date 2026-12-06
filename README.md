@@ -25,5 +25,5 @@ I'm a BCA student learning programing and improving my problem solving skills st
 
 4. Merging arrays
 
--File : merged_arrays.c
--Description : A C program which merges two arrays using for loops. 
+- File : merged_arrays.c
+- Description : A C program which merges two arrays using for loops. 
